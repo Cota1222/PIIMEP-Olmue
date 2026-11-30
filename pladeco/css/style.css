@@ -1107,6 +1107,10 @@ button:focus-visible {
     font-size: 0.85rem;
 }
 
+/* ==========================================
+   BOTONES DEL FORMULARIO DE INICIATIVAS
+   ========================================== */
+
 .modal-iniciativa-acciones {
     display: flex;
     justify-content: flex-end;
@@ -1116,11 +1120,54 @@ button:focus-visible {
 }
 
 .modal-iniciativa-acciones button {
-    padding: 10px 15px;
-    border: 1px solid #D5DDD7;
+    appearance: none;
+    -webkit-appearance: none;
+
+    min-height: 44px;
+    padding: 11px 18px;
+
+    border: 1px solid transparent;
     border-radius: 8px;
-    background: #FFFFFF;
+
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 1.2;
+
     cursor: pointer;
+    transition: background 0.2s ease, transform 0.2s ease;
+}
+
+/* CANCELAR */
+#btn-cancelar-iniciativa {
+    background: #F1F3F2;
+    border-color: #D5DDD7;
+    color: #374151;
+}
+
+#btn-cancelar-iniciativa:hover {
+    background: #E5E9E6;
+}
+
+/* ENVIAR PROPUESTA */
+#btn-enviar-iniciativa {
+    background: #2E7D32;
+    border-color: #256428;
+    color: #FFFFFF !important;
+    font-weight: 700;
+}
+
+#btn-enviar-iniciativa:hover:not(:disabled) {
+    background: #256428;
+}
+
+#btn-enviar-iniciativa:active:not(:disabled) {
+    transform: scale(0.98);
+}
+
+#btn-enviar-iniciativa:disabled {
+    opacity: 0.55;
+    cursor: not-allowed;
 }
 
 
@@ -2534,5 +2581,31 @@ button:focus-visible {
 @media (max-width: 480px) {
     .leaflet-popup-content {
         max-width: 260px;
+    }
+}
+/* ==========================================
+   BOTONES DEL FORMULARIO EN MÓVILES
+   ========================================== */
+
+@media (max-width: 768px) {
+
+    .modal-iniciativa-acciones {
+        display: flex;
+        flex-direction: column-reverse;
+        gap: 10px;
+        width: 100%;
+    }
+
+    .modal-iniciativa-acciones button {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+
+        width: 100%;
+        min-height: 48px;
+        box-sizing: border-box;
+
+        font-size: 15px;
+        border-radius: 10px;
     }
 }
