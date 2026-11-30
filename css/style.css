@@ -482,98 +482,89 @@ TARJETA DE INGRESO
 
 }
 
-
-
 /* ======================================
 FORMULARIO
 ====================================== */
 
-#formulario-ingreso{
+#formulario-ingreso {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
 
-    display:flex;
+#formulario-ingreso label {
+    font-size: 14px;
+    font-weight: 600;
+    margin-top: 10px;
+}
 
-    flex-direction:column;
+#formulario-ingreso input {
+    display: block;
+    width: 100%;
+    box-sizing: border-box;
+    padding: 14px;
+    border-radius: 10px;
+    border: 1px solid var(--gris-borde);
+    font-size: 15px;
+    background: white;
+}
 
-    gap:10px;
-
+#formulario-ingreso input:focus {
+    outline: none;
+    border-color: var(--azul-principal);
+    box-shadow: 0 0 0 3px rgba(0, 90, 156, .12);
 }
 
 
+/* ======================================
+BOTÓN PRINCIPAL — PLADECO
+====================================== */
 
-#formulario-ingreso label{
+#boton-participar-pladeco {
+    display: block;
+    width: 100%;
+    box-sizing: border-box;
+    margin-top: 20px;
+    padding: 18px;
+    border-radius: 12px;
+    background: var(--azul-principal);
+    color: white;
+    font-size: 18px;
+    font-weight: 700;
+    text-align: center;
+    text-decoration: none;
+    box-shadow: 0 5px 12px rgba(0, 90, 156, .22);
+    transition: .2s;
+}
 
-    font-size:14px;
-
-    font-weight:600;
-
-    margin-top:10px;
-
+#boton-participar-pladeco:hover {
+    background: var(--azul-oscuro);
+    transform: translateY(-2px);
+    box-shadow: 0 8px 16px rgba(0, 90, 156, .28);
 }
 
 
+/* ======================================
+BOTÓN SECUNDARIO — PIIMEP
+====================================== */
 
-#formulario-ingreso input{
-
-    padding:14px;
-
-    border-radius:10px;
-
-    border:1px solid var(--gris-borde);
-
-    font-size:15px;
-
-    background:white;
-
+#formulario-ingreso #boton-participar-piimep {
+    width: 85%;
+    align-self: center;
+    margin-top: 5px;
+    padding: 12px;
+    border: 1px solid var(--gris-borde);
+    border-radius: 10px;
+    background: #F3F5F7;
+    color: var(--azul-oscuro);
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: .2s;
 }
 
-
-
-#formulario-ingreso input:focus{
-
-    outline:none;
-
-    border-color:var(--azul-principal);
-
-    box-shadow:
-
-        0 0 0 3px
-
-        rgba(0,90,156,.12);
-
-}
-
-
-
-#formulario-ingreso button{
-
-    margin-top:20px;
-
-    padding:15px;
-
-    border:none;
-
-    border-radius:10px;
-
-    background:var(--azul-principal);
-
-    color:white;
-
-    font-size:16px;
-
-    font-weight:600;
-
-    cursor:pointer;
-
-    transition:.2s;
-
-}
-
-
-
-#formulario-ingreso button:hover{
-
-    background:var(--azul-oscuro);
-
+#formulario-ingreso #boton-participar-piimep:hover {
+    background: #E5EAF0;
 }
 
 

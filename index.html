@@ -311,98 +311,85 @@ INVITACIÓN A LA PARTICIPACIÓN
 
 
         <!-- ======================================
-        SECCIÓN PARTICIPACIÓN
-        ====================================== -->
+SECCIÓN PARTICIPACIÓN
+====================================== -->
 
-        <section
-            id="seccion-participar"
-            class="seccion-participar"
-        >
-
-
-            <div class="tarjeta-ingreso">
-
-
-                <div class="logo-municipal">
-
-                    <img
-                        src="asstes/image/Logo Olmue.png"
-                        alt="Municipalidad de Olmué"
-                    >
-
-                </div>
-
-
-                <h2>
-                    Participa en la planificación de Olmué
-                </h2>
-
-
-                <p class="subtitulo">
-
-                    Ingresa tus datos para participar en el proceso
-    de planificación integrada: comparte iniciativas
-    para el PLADECO y conoce y prioriza proyectos
-    del PIIMEP.
-
-                </p>
-
-
-
-                <form id="formulario-ingreso">
-
-
-                    <label for="nombre">
-                        Nombre
-                    </label>
-
-
-                    <input
-                        type="text"
-                        id="nombre"
-                        placeholder="Ingrese su nombre"
-                        required
-                    >
-
-
-
-                    <label for="direccion">
-                        Dirección
-                    </label>
-
-
-                    <input
-                        type="text"
-                        id="direccion"
-                        placeholder="Ingrese su dirección"
-                        required
-                    >
-
-
-<button type="submit">
-    Participar en PIIMEP →
-</button>
-
-
-<a
-    id="boton-participar-pladeco"
-    href="pladeco/"
+<section
+    id="seccion-participar"
+    class="seccion-participar"
 >
-    Participar en PLADECO →
-</a>
 
-                </form>
+    <div class="tarjeta-ingreso">
 
+        <div class="logo-municipal">
 
-            </div>
+            <img
+                src="asstes/image/Logo Olmue.png"
+                alt="Municipalidad de Olmué"
+            >
 
+        </div>
 
-        </section>
+        <h2>
+            Participa en la planificación de Olmué
+        </h2>
 
+        <p class="subtitulo">
+            Ingresa tus datos para participar en el proceso
+            de planificación integrada: comparte iniciativas
+            para el PLADECO y conoce y prioriza proyectos
+            del PIIMEP.
+        </p>
 
-    </main>
+        <form id="formulario-ingreso">
 
+            <label for="nombre">
+                Nombre
+            </label>
 
+            <input
+                type="text"
+                id="nombre"
+                placeholder="Ingrese su nombre"
+                required
+            >
+
+            <label for="direccion">
+                Dirección
+            </label>
+
+            <input
+                type="text"
+                id="direccion"
+                placeholder="Ingrese su dirección"
+                required
+            >
+
+            <!-- BOTÓN PRINCIPAL: PLADECO -->
+            <a
+                id="boton-participar-pladeco"
+                class="boton-participar-pladeco"
+                href="pladeco/"
+            >
+                Participar en PLADECO →
+            </a>
+
+            <!-- BOTÓN SECUNDARIO: PIIMEP -->
+            <button
+                type="submit"
+                id="boton-participar-piimep"
+                class="boton-participar-piimep"
+            >
+                Participar en PIIMEP →
+            </button>
+
+        </form>
+
+    </div>
+
+</section>
+
+</main>
 
     <!-- ======================================
     BOTÓN FLOTANTE
@@ -691,7 +678,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
 // Período oficial, según la hora de Chile continental.
 const APERTURA = "20261102000000";
-const CIERRE = "20261201235959";
+const CIERRE = "20261215235959";
 
     function obtenerFechaChile() {
         const partes = new Intl.DateTimeFormat("en-GB", {

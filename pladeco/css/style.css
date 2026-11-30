@@ -784,22 +784,51 @@ button:focus-visible {
 }
 
 
+/* ==========================================
+   BOTÓN ESCRITORIO: CREAR INICIATIVA VECINAL
+   ========================================== */
+
 .boton-crear-iniciativa {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+
     width: 100%;
-    margin-top: 16px;
-    padding: 11px 14px;
-    border: none;
-    border-radius: 8px;
-    background: var(--color-vecinal);
+    margin-top: 18px;
+    padding: 15px 16px;
+
+    border: 2px solid #256428;
+    border-radius: 10px;
+
+    background: linear-gradient(135deg, #388E3C, #2E7D32);
     color: #FFFFFF;
+
     font: inherit;
-    font-weight: 600;
+    font-size: 15px;
+    font-weight: 700;
+
     cursor: pointer;
+
+    box-shadow: 0 4px 10px rgba(46, 125, 50, 0.25);
+    transition: background 0.2s ease, transform 0.2s ease,
+                box-shadow 0.2s ease;
+}
+
+.boton-crear-iniciativa:hover:not(:disabled) {
+    background: linear-gradient(135deg, #43A047, #256428);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 14px rgba(46, 125, 50, 0.32);
+}
+
+.boton-crear-iniciativa:active:not(:disabled) {
+    transform: translateY(0) scale(0.99);
 }
 
 .boton-crear-iniciativa:disabled {
     opacity: 0.55;
     cursor: not-allowed;
+    box-shadow: none;
 }
 
 @media (max-width: 600px) {
@@ -1609,37 +1638,42 @@ button:focus-visible {
         display: flex;
         position: absolute;
         z-index: 1000;
+
         left: 50%;
         bottom: 70px;
         transform: translateX(-50%);
+
         align-items: center;
         justify-content: center;
-        gap: 8px;
+        gap: 9px;
 
         width: calc(100% - 32px);
-        max-width: 360px;
-        padding: 14px 18px;
+        max-width: 380px;
+        padding: 16px 18px;
 
-        border: none;
-        border-radius: 10px;
-        background-color: #2E7D32;
+        border: 2px solid #256428;
+        border-radius: 12px;
+
+        background: linear-gradient(135deg, #388E3C, #2E7D32);
         color: #FFFFFF;
 
-        font-size: 15px;
-        font-weight: 600;
+        font-size: 16px;
+        font-weight: 700;
         cursor: pointer;
-        box-shadow: 0 3px 10px rgba(0, 0, 0, 0.25);
+
+        box-shadow: 0 5px 14px rgba(0, 0, 0, 0.3);
+        transition: background 0.2s ease, box-shadow 0.2s ease;
     }
 
     #btn-crear-iniciativa-movil:active {
-        transform: translateX(-50%) scale(0.98);
+        transform: translateX(-50%) scale(0.97);
+        background: #256428;
     }
 
     #btn-crear-iniciativa-movil:hover {
-        background-color: #256428;
+        background: linear-gradient(135deg, #43A047, #256428);
     }
 }
-
 
 /* ==========================================
    BARRA MÓVIL DE SELECCIÓN DE GEOMETRÍA
